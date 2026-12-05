@@ -24,6 +24,24 @@ body {
 
 a { color: inherit; }
 
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #e5a000;
+  border-radius: 50%;
+}
 .site-header {
   width: min(1040px, calc(100% - 48px));
   margin: 0 auto;
