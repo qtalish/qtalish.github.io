@@ -27,21 +27,25 @@ a { color: inherit; }
 .status {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 7px 12px;
-  border-radius: 20px;
-  background: #f1f5f9;
-  color: #475569;
-  font-size: 13px;
-  font-weight: 600;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 30px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
-  background: #e5a000;
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
   border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
 }
+
 .site-header {
   width: min(1040px, calc(100% - 48px));
   margin: 0 auto;
